@@ -2,8 +2,8 @@
 
 
 1. complete application conversion
-* Rewrite Build Script
-* Move integration; Scripts
+   * Rewrite Build Script
+   * Move integration; Scripts
 1. preserve attachements and other folders
 1. Run Base Metrics
 1. Create Code Quality Improvement plan
