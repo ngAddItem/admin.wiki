@@ -1,10 +1,9 @@
+# THINGS TO DO QUARTER ONE [ENDS 3/31]
 
-
-
-1. complete application conversion
+1. Complete Application Conversion
    * Rewrite Build Script
-   * Move integration; Scripts
-   * preserve attachements and other folders
+   * Include integration; Scripts folder in distribution folder
+   * Preserve attachments and other folders
 1. Create Code Metric System
    * Run Base Metrics
    * Create Code Quality Improvement plan
